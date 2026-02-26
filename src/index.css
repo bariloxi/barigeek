@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 120 100% 50%;
+
+    --card: 0 0% 7%;
+    --card-foreground: 120 100% 50%;
+
+    --popover: 0 0% 7%;
+    --popover-foreground: 120 100% 50%;
+
+    --primary: 120 100% 50%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 120 100% 50%;
+
+    --muted: 0 0% 14%;
+    --muted-foreground: 120 20% 55%;
+
+    --accent: 120 100% 25%;
+    --accent-foreground: 120 100% 80%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 120 40% 15%;
+    --input: 120 40% 15%;
+    --ring: 120 100% 50%;
+
+    --radius: 0.5rem;
+
+    --neon-glow: 0 0 7px hsl(120 100% 50%), 0 0 10px hsl(120 100% 50%), 0 0 21px hsl(120 100% 50%), 0 0 42px hsl(120 100% 30%);
+    --neon-glow-sm: 0 0 5px hsl(120 100% 50% / 0.5), 0 0 10px hsl(120 100% 50% / 0.3);
+    --neon-text-glow: 0 0 7px hsl(120 100% 50% / 0.8), 0 0 20px hsl(120 100% 50% / 0.4);
+
+    --sidebar-background: 0 0% 6%;
+    --sidebar-foreground: 120 100% 50%;
+    --sidebar-primary: 120 100% 50%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 120 100% 15%;
+    --sidebar-accent-foreground: 120 100% 50%;
+    --sidebar-border: 120 40% 15%;
+    --sidebar-ring: 120 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-rajdhani;
+  }
+}
+
+@layer utilities {
+  .font-orbitron {
+    font-family: 'Orbitron', sans-serif;
+  }
+  .font-rajdhani {
+    font-family: 'Rajdhani', sans-serif;
+  }
+  .font-mono-tech {
+    font-family: 'Share Tech Mono', monospace;
+  }
+  .neon-glow {
+    box-shadow: var(--neon-glow);
+  }
+  .neon-glow-sm {
+    box-shadow: var(--neon-glow-sm);
+  }
+  .neon-text {
+    text-shadow: var(--neon-text-glow);
+  }
+  .neon-border {
+    border-color: hsl(120 100% 50%);
+    box-shadow: var(--neon-glow-sm);
+  }
+  .scanline {
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      hsl(120 100% 50% / 0.03) 2px,
+      hsl(120 100% 50% / 0.03) 4px
+    );
+  }
+}
